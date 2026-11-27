@@ -5,9 +5,9 @@
 
 #### (860)123-4567
 
-#### justine.phillips-gallucci@uconn.edu
+#### justine@example.com
 
-#### http://www.linkedin.com/in/justinephillipsgallucci
+#### http://www.linkedin.com/in/notreallyjustine
 
 # Summary
 >Planning analyst with experience in spatial data analysis, land use policies relating to conservation, housing development, and energy siting, and stakeholder engagement. 
@@ -54,7 +54,7 @@ _Apprentice Urban Forester_ (September 2021 - September 2022)
 **University of Connecticut**, College of Liberal Arts and Sciences, Storrs, CT  
     Dual Degree, _Bachelor of Arts in Environmental Studies, Bachelor of Arts in Political Science_ (Conferred May 2021)  
     - **Honors:** cum laude  
-    - **Awards:** Edwin Way Teale Award for Nature Writing (2020), New England Scholar (2017-2021), Alpha Lambda Delta Honor Society (2016-2021), Dean's List (2016-2021)
+    - **Awards:** New England Scholar (2017-2021), Alpha Lambda Delta Honor Society (2016-2021), Dean's List (2016-2021)
 
 
 [UConn]: https://uconn.edu/
